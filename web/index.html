@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="AI Radar — AI intelligence and engineering signals.">
+  <title>AI Radar — synflux-nexus</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">
+      <span class="brand-mark">S</span>
+      <span>synflux-nexus <span class="muted">/ AI Radar</span></span>
+    </a>
+    <a class="github-link" href="https://github.com/synflux-nexus/ai-radar">
+      GitHub ↗
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">INDEPENDENT AI INTELLIGENCE</p>
+      <h1>Track the signals.<br><span>Understand the future.</span></h1>
+      <p class="intro">
+        Discover the latest developments across AI models, research,
+        hardware, compilers, and performance engineering.
+      </p>
+    </section>
+
+    <section class="stats" aria-label="Dashboard statistics">
+      <div class="stat"><strong id="total-count">—</strong><span>Total signals</span></div>
+      <div class="stat"><strong id="category-count">—</strong><span>Categories</span></div>
+      <div class="stat"><strong id="updated-at">—</strong><span>Last refreshed</span></div>
+    </section>
+
+    <section class="feed">
+      <div class="feed-heading">
+        <div>
+          <p class="eyebrow">INTELLIGENCE FEED</p>
+          <h2>Latest signals</h2>
+        </div>
+        <span id="result-count" class="muted"></span>
+      </div>
+
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search signals..." aria-label="Search signals">
+        <select id="category" aria-label="Filter by category">
+          <option value="all">All categories</option>
+        </select>
+        <select id="sort" aria-label="Sort signals">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+        </select>
+      </div>
+
+      <div id="status" class="status">Loading intelligence feed...</div>
+      <div id="signals" class="signals"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>synflux-nexus</span>
+    <span>Research · Intelligence · Engineering</span>
+  </footer>
+</body>
+</html>
+  
