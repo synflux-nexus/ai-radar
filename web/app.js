@@ -1,5 +1,5 @@
 
-const DATA_URL = "../data/signals.json";
+const DATA_URL = "./data/signals.json";
 
 const signalsElement = document.getElementById("signals");
 const statusElement = document.getElementById("status");
