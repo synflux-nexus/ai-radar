@@ -11,31 +11,47 @@ OUTPUT_FILE = ROOT / "data" / "signals.json"
 
 
 def make_id(url: str) -> str:
-    return hashlib.sha256(url.encode()).hexdigest()[:16]
+    return hashlib.sha256(url.strip().encode()).hexdigest()[:16]
 
 
 def collect():
     config = json.loads(SOURCE_FILE.read_text(encoding="utf-8"))
-    signals = []
+    signals_by_url = {}
 
     for source in config["sources"]:
-        feed = feedparser.parse(source["url"])
+        print(f"Fetching: {source['name']}")
 
-        for entry in feed.entries:
-            url = entry.get("link", "")
-            if not url:
+        try:
+            feed = feedparser.parse(source["url"])
+
+            if feed.bozo and not feed.entries:
+                print(f"WARNING: Failed to parse {source['name']}")
                 continue
 
-            signals.append({
-                "id": make_id(url),
-                "title": entry.get("title", ""),
-                "url": url,
-                "source": source["name"],
-                "category": source["category"],
-                "summary": entry.get("summary", ""),
-                "published_at": entry.get("published", ""),
-                "collected_at": datetime.now(timezone.utc).isoformat(),
-            })
+            for entry in feed.entries:
+                url = entry.get("link", "").strip()
+                if not url or url in signals_by_url:
+                    continue
+
+                signals_by_url[url] = {
+                    "id": make_id(url),
+                    "title": entry.get("title", ""),
+                    "url": url,
+                    "source": source["name"],
+                    "category": source["category"],
+                    "summary": entry.get("summary", ""),
+                    "published_at": entry.get("published", ""),
+                    "collected_at": datetime.now(
+                        timezone.utc
+                    ).isoformat(),
+                }
+
+            print(f"  Retrieved: {len(feed.entries)} entries")
+
+        except Exception as error:
+            print(f"ERROR: {source['name']}: {error}")
+
+    signals = list(signals_by_url.values())
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(
@@ -43,7 +59,7 @@ def collect():
         encoding="utf-8",
     )
 
-    print(f"Collected {len(signals)} signals.")
+    print(f"Total unique signals: {len(signals)}")
 
 
 if __name__ == "__main__":
