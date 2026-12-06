@@ -1,5 +1,16 @@
 [
   {
+    "id": "f45b74e686d6cb9b",
+    "title": "一张图看懂 Qwen3.8-27B架构",
+    "url": "",
+    "source": "Xiaohongshu",
+    "category": "models",
+    "summary": "最近把 Qwen3.8-27B 的完整神经网络架构拆了一遍，最大的感受是： 它并不是简单地堆叠几十层标准 Attention，而是把 Gated DeltaNet、全注意力、视觉编码器和 MTP 推测解码组合到了一起。 整套模型约 277.8 亿参数，语言主干共有 64 层，按照下面的结构循环 16 次： 3 × Gated DeltaNet + 1 × Gated Full Attention 也就是： 48 层 Gated DeltaNet 16 层全注意力 隐藏维度 5,120 SwiGLU 中间维度 17,408 原生上下文长度 262K YaRN 可扩展至约 1M 为什么要混合两种 Token Mixer？ 🔵 Gated DeltaNet 使用固定大小的循环状态保存历史信息，不需要让 KV Cache 随上下文持续增长，更适合处理超长序列。 🟠 Gated Full...",
+    "content": "最近把 Qwen3.8-27B 的完整神经网络架构拆了一遍，最大的感受是： 它并不是简单地堆叠几十层标准 Attention，而是把 Gated DeltaNet、全注意力、视觉编码器和 MTP 推测解码组合到了一起。 整套模型约 277.8 亿参数，语言主干共有 64 层，按照下面的结构循环 16 次： 3 × Gated DeltaNet + 1 × Gated Full Attention 也就是： 48 层 Gated DeltaNet 16 层全注意力 隐藏维度 5,120 SwiGLU 中间维度 17,408 原生上下文长度 262K YaRN 可扩展至约 1M 为什么要混合两种 Token Mixer？ 🔵 Gated DeltaNet 使用固定大小的循环状态保存历史信息，不需要让 KV Cache 随上下文持续增长，更适合处理超长序列。 🟠 Gated Full Attention 负责精确的全局信息检索。模型采用 GQA： 24 个 Query Heads 4 个 Key/Value Heads Head Dim = 256 只有 16 层需要维护标准 KV Cache，在长上下文场景下能明显降低显存压力。 🟢 原生多模态视觉编码器 图片和视频先经过 Conv3D Patch Embedding，再进入 27 层 Vision Transformer；随后通过 2×2 Patch Merger，将视觉特征映射到与文本相同的 5,120 维空间。 最终，文字、图片和视频都被组织成同一个多模态 Token 序列。 🟣 MTP 推测解码 模型还包含一个辅助预测头，能够提前生成候选 Token，再交给主模型批量验证。 需要注意：MTP 是辅助推测解码模块，并不是语言主干的第 65 层。 总结来说，Qwen3.8-27B 的核心思路是： 用 DeltaNet 承担长程记忆，用 Attention 完成精准检索，再用 MTP 提升生成速度。 如果再加上MoE，这类混合架构，很可能会成为下一代长上下文大模型的重要方向 完整架构和张量维度都整理在图里了，建议收藏放大看",
+    "published_at": "2026-12-06T10:53:28.259138+00:00",
+    "collected_at": "2026-12-06T10:53:28.259138+00:00"
+  },
+  {
     "id": "05ccc4646dc2bd8d",
     "title": "登录 - rednote - share, connect, love",
     "url": "https://www.rednote.com/login?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%2F6a807dcf000000003301e572%3Fxsec_token%3DABMjB70PehvItzX3kSxgXc-gBMrKfEytMgQOCPYacYCq0%3D%26xsec_source%3Dpc_search%26source%3Dweb_explore_feed%26exSource%3Dnull",
