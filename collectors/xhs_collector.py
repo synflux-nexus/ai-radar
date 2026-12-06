@@ -11,6 +11,8 @@ from urllib.request import Request, urlopen
 
 
 ALLOWED_DOMAINS = {
+    "xiaohongshu.com",
+    "www.xiaohongshu.com",
     "rednote.com",
     "www.rednote.com",
 }
