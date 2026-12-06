@@ -1,4 +1,4 @@
-
+ 
 #!/usr/bin/env python3
 """Extract public metadata from a Xiaohongshu share link."""
 
@@ -11,12 +11,8 @@ from urllib.request import Request, urlopen
 
 
 ALLOWED_DOMAINS = {
-    "xiaohongshu.com",
-    "www.xiaohongshu.com",
-    "xhslink.com",
-    "www.xhslink.com",
-    "xhslink.cn",
-    "www.xhslink.cn",
+    "rednote.com",
+    "www.rednote.com",
 }
 
 
