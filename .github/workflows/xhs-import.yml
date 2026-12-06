@@ -1,0 +1,32 @@
+
+name: Import Xiaohongshu Post
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Xiaohongshu share URL"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Parse Xiaohongshu post
+        env:
+          XHS_URL: ${{ inputs.url }}
+        run: |
+          python collectors/xhs_collector.py "$XHS_URL"
