@@ -62,7 +62,9 @@ def clean_text(value):
 
 
 def main():
-    post_url = validate_url(required_env("XHS_URL"))
+    raw_url = os.getenv("XHS_URL", "").strip()
+    post_url = validate_url(raw_url) if raw_url else ""
+    
     title = clean_text(required_env("XHS_TITLE"))
     content = clean_text(required_env("XHS_CONTENT"))
     category = required_env("XHS_CATEGORY").lower()
@@ -94,9 +96,14 @@ def main():
     if any(item.get("url") == post_url for item in signals):
         print("This post has already been imported.")
         return
-
-    post_id = hashlib.sha256(post_url.encode("utf-8")).hexdigest()[:16]
-
+    
+    # Use URL as identity when available; otherwise use title + content.
+    identity = post_url or f"{title}\n{content}"
+    post_id = hashlib.sha256(identity.encode("utf-8")).hexdigest()[:16]
+    if post_url and any(item.get("url") == post_url for item in signals):
+        print("Post already exists.")
+        return
+        
     signal = {
         "id": post_id,
         "title": title,
