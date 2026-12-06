@@ -5,8 +5,8 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Xiaohongshu share URL"
-        required: true
+        description: "Optional share URL"
+        required: false
         type: string
 
       title:
