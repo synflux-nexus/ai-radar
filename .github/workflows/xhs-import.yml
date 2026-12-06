@@ -9,6 +9,34 @@ on:
         required: true
         type: string
 
+      title:
+        description: "Post title"
+        required: true
+        type: string
+
+      content:
+        description: "Post content"
+        required: true
+        type: string
+
+      category:
+        description: "Content category"
+        required: true
+        type: choice
+        options:
+          - models
+          - research
+          - compilers
+          - runtimes
+          - hardware
+          - infrastructure
+          - agents
+          - applications
+
+      image_url:
+        description: "Optional image URL"
+        required: false
+        type: string
 permissions:
   contents: write
   actions: write
