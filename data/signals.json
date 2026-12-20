@@ -7,7 +7,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 16 Dec 2026 20:03:38 +0000",
-    "collected_at": "2026-12-20T03:41:27.478060+00:00"
+    "collected_at": "2026-12-20T11:39:00.023538+00:00"
   },
   {
     "id": "ec20092f3711ddfa",
@@ -17,7 +17,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 16 Dec 2026 16:00:35 +0000",
-    "collected_at": "2026-12-20T03:41:27.478079+00:00"
+    "collected_at": "2026-12-20T11:39:00.023556+00:00"
   },
   {
     "id": "6b2e7b3a5c370fec",
@@ -27,7 +27,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 15 Dec 2026 18:01:30 +0000",
-    "collected_at": "2026-12-20T03:41:27.478084+00:00"
+    "collected_at": "2026-12-20T11:39:00.023560+00:00"
   },
   {
     "id": "eae2e5f8a61966bb",
@@ -37,7 +37,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 15 Dec 2026 17:53:30 +0000",
-    "collected_at": "2026-12-20T03:41:27.478087+00:00"
+    "collected_at": "2026-12-20T11:39:00.023563+00:00"
   },
   {
     "id": "5efddc4eda891ef0",
@@ -47,7 +47,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 15 Dec 2026 09:55:26 +0000",
-    "collected_at": "2026-12-20T03:41:27.478091+00:00"
+    "collected_at": "2026-12-20T11:39:00.023567+00:00"
   },
   {
     "id": "34c9d7b5e73b0d86",
@@ -57,7 +57,7 @@
     "category": "models",
     "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
     "published_at": "Fri, 11 Dec 2026 14:59:34 +0000",
-    "collected_at": "2026-12-20T03:41:27.478095+00:00"
+    "collected_at": "2026-12-20T11:39:00.023570+00:00"
   },
   {
     "id": "6aa30f785d4a7dc8",
@@ -67,7 +67,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 10 Dec 2026 17:06:40 +0000",
-    "collected_at": "2026-12-20T03:41:27.478099+00:00"
+    "collected_at": "2026-12-20T11:39:00.023573+00:00"
   },
   {
     "id": "454c1a6080b4d980",
@@ -77,7 +77,7 @@
     "category": "models",
     "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
     "published_at": "Thu, 10 Dec 2026 13:59:25 +0000",
-    "collected_at": "2026-12-20T03:41:27.478102+00:00"
+    "collected_at": "2026-12-20T11:39:00.023576+00:00"
   },
   {
     "id": "bc6025967d0f52e6",
@@ -87,7 +87,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 08 Dec 2026 14:20:38 +0000",
-    "collected_at": "2026-12-20T03:41:27.478105+00:00"
+    "collected_at": "2026-12-20T11:39:00.023579+00:00"
   },
   {
     "id": "dc8607cd040230b3",
@@ -97,7 +97,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 08 Dec 2026 14:20:38 +0000",
-    "collected_at": "2026-12-20T03:41:27.478108+00:00"
+    "collected_at": "2026-12-20T11:39:00.023581+00:00"
   },
   {
     "id": "44bff40c9fe9a872",
@@ -107,7 +107,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
-    "collected_at": "2026-12-20T03:41:27.478112+00:00"
+    "collected_at": "2026-12-20T11:39:00.023584+00:00"
   },
   {
     "id": "8865f1872d6a4d13",
@@ -117,7 +117,7 @@
     "category": "models",
     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
     "published_at": "Tue, 01 Dec 2026 16:58:29 +0000",
-    "collected_at": "2026-12-20T03:41:27.478115+00:00"
+    "collected_at": "2026-12-20T11:39:00.023587+00:00"
   },
   {
     "id": "10ef75306f1db512",
@@ -127,7 +127,7 @@
     "category": "models",
     "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
     "published_at": "Tue, 24 Nov 2026 13:07:53 +0000",
-    "collected_at": "2026-12-20T03:41:27.478118+00:00"
+    "collected_at": "2026-12-20T11:39:00.023590+00:00"
   },
   {
     "id": "3ffa5c39e01e3431",
@@ -137,7 +137,7 @@
     "category": "models",
     "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
     "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
-    "collected_at": "2026-12-20T03:41:27.478122+00:00"
+    "collected_at": "2026-12-20T11:39:00.023593+00:00"
   },
   {
     "id": "95da0fde7d56c751",
@@ -147,7 +147,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 18 Nov 2026 21:35:43 +0000",
-    "collected_at": "2026-12-20T03:41:27.478125+00:00"
+    "collected_at": "2026-12-20T11:39:00.023596+00:00"
   },
   {
     "id": "038b605491b0a4a8",
@@ -157,7 +157,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 18 Nov 2026 21:35:43 +0000",
-    "collected_at": "2026-12-20T03:41:27.478128+00:00"
+    "collected_at": "2026-12-20T11:39:00.023599+00:00"
   },
   {
     "id": "cac57b5217ba2caa",
@@ -167,7 +167,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 18 Nov 2026 18:13:42 +0000",
-    "collected_at": "2026-12-20T03:41:27.478131+00:00"
+    "collected_at": "2026-12-20T11:39:00.023602+00:00"
   },
   {
     "id": "c7a410ad3b862809",
@@ -177,7 +177,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 12 Nov 2026 18:00:50 +0000",
-    "collected_at": "2026-12-20T03:41:27.478134+00:00"
+    "collected_at": "2026-12-20T11:39:00.023605+00:00"
   },
   {
     "id": "833534b672b8daa3",
@@ -187,7 +187,7 @@
     "category": "models",
     "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
     "published_at": "Wed, 11 Nov 2026 15:00:15 +0000",
-    "collected_at": "2026-12-20T03:41:27.478137+00:00"
+    "collected_at": "2026-12-20T11:39:00.023607+00:00"
   },
   {
     "id": "6d8eb3bcd497222d",
@@ -197,7 +197,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 10 Nov 2026 16:03:47 +0000",
-    "collected_at": "2026-12-20T03:41:27.478140+00:00"
+    "collected_at": "2026-12-20T11:39:00.023610+00:00"
   },
   {
     "id": "f321c904268bcef2",
@@ -207,7 +207,7 @@
     "category": "models",
     "summary": "AlphaProof Code agents wrote three  million lines of proofs in Lean to verify Signal’s core encryption.",
     "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
-    "collected_at": "2026-12-20T03:41:27.478144+00:00"
+    "collected_at": "2026-12-20T11:39:00.023613+00:00"
   },
   {
     "id": "d0f9bf46fa9dba7c",
@@ -217,7 +217,7 @@
     "category": "models",
     "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
     "published_at": "Tue, 10 Nov 2026 11:13:04 +0000",
-    "collected_at": "2026-12-20T03:41:27.478147+00:00"
+    "collected_at": "2026-12-20T11:39:00.023618+00:00"
   },
   {
     "id": "8827aad4505e69ef",
@@ -227,7 +227,7 @@
     "category": "models",
     "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
     "published_at": "Mon, 09 Nov 2026 19:51:47 +0000",
-    "collected_at": "2026-12-20T03:41:27.478150+00:00"
+    "collected_at": "2026-12-20T11:39:00.023621+00:00"
   },
   {
     "id": "f09d7876c1e95fca",
@@ -237,7 +237,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 05 Nov 2026 17:05:16 +0000",
-    "collected_at": "2026-12-20T03:41:27.478153+00:00"
+    "collected_at": "2026-12-20T11:39:00.023624+00:00"
   },
   {
     "id": "da38bc697163569b",
@@ -247,7 +247,7 @@
     "category": "models",
     "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
     "published_at": "Tue, 03 Nov 2026 17:01:49 +0000",
-    "collected_at": "2026-12-20T03:41:27.478156+00:00"
+    "collected_at": "2026-12-20T11:39:00.023627+00:00"
   },
   {
     "id": "1b296d8bb115085d",
@@ -257,7 +257,7 @@
     "category": "models",
     "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
     "published_at": "Fri, 30 Oct 2026 14:18:30 +0000",
-    "collected_at": "2026-12-20T03:41:27.478160+00:00"
+    "collected_at": "2026-12-20T11:39:00.023629+00:00"
   },
   {
     "id": "e8e0cb1d0e685ced",
@@ -267,7 +267,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 28 Oct 2026 17:00:58 +0000",
-    "collected_at": "2026-12-20T03:41:27.478163+00:00"
+    "collected_at": "2026-12-20T11:39:00.023632+00:00"
   },
   {
     "id": "393575ee7d83ff0a",
@@ -277,7 +277,7 @@
     "category": "models",
     "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
     "published_at": "Tue, 27 Oct 2026 16:01:38 +0000",
-    "collected_at": "2026-12-20T03:41:27.478166+00:00"
+    "collected_at": "2026-12-20T11:39:00.023635+00:00"
   },
   {
     "id": "301925b8adfcebab",
@@ -287,7 +287,7 @@
     "category": "models",
     "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
     "published_at": "Thu, 22 Oct 2026 14:30:24 +0000",
-    "collected_at": "2026-12-20T03:41:27.478169+00:00"
+    "collected_at": "2026-12-20T11:39:00.023638+00:00"
   },
   {
     "id": "ad09b0946a60b7ff",
@@ -297,7 +297,7 @@
     "category": "models",
     "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
     "published_at": "Thu, 15 Oct 2026 16:08:03 +0000",
-    "collected_at": "2026-12-20T03:41:27.478172+00:00"
+    "collected_at": "2026-12-20T11:39:00.023641+00:00"
   },
   {
     "id": "36a7e1c23fbbe3b1",
@@ -307,7 +307,7 @@
     "category": "models",
     "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
     "published_at": "Wed, 14 Oct 2026 02:00:14 +0000",
-    "collected_at": "2026-12-20T03:41:27.478175+00:00"
+    "collected_at": "2026-12-20T11:39:00.023644+00:00"
   },
   {
     "id": "8b1ab1df41ac00d8",
@@ -317,7 +317,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 13 Oct 2026 19:43:07 +0000",
-    "collected_at": "2026-12-20T03:41:27.478178+00:00"
+    "collected_at": "2026-12-20T11:39:00.023647+00:00"
   },
   {
     "id": "94cc08977f17740f",
@@ -327,7 +327,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 13 Oct 2026 16:01:58 +0000",
-    "collected_at": "2026-12-20T03:41:27.478182+00:00"
+    "collected_at": "2026-12-20T11:39:00.023649+00:00"
   },
   {
     "id": "851107eacfc8ba0f",
@@ -337,7 +337,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 13 Oct 2026 16:01:52 +0000",
-    "collected_at": "2026-12-20T03:41:27.478185+00:00"
+    "collected_at": "2026-12-20T11:39:00.023652+00:00"
   },
   {
     "id": "c11a83f73b42d756",
@@ -347,7 +347,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 06 Oct 2026 19:57:04 +0000",
-    "collected_at": "2026-12-20T03:41:27.478188+00:00"
+    "collected_at": "2026-12-20T11:39:00.023654+00:00"
   },
   {
     "id": "ce56aa83d0064ef1",
@@ -357,7 +357,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 30 Sep 2026 20:01:45 +0000",
-    "collected_at": "2026-12-20T03:41:27.478191+00:00"
+    "collected_at": "2026-12-20T11:39:00.023657+00:00"
   },
   {
     "id": "c696e8b1f3422473",
@@ -367,7 +367,7 @@
     "category": "models",
     "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
     "published_at": "Wed, 30 Sep 2026 15:03:07 +0000",
-    "collected_at": "2026-12-20T03:41:27.478194+00:00"
+    "collected_at": "2026-12-20T11:39:00.023660+00:00"
   },
   {
     "id": "34692efacd3b982a",
@@ -377,7 +377,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 24 Sep 2026 16:20:39 +0000",
-    "collected_at": "2026-12-20T03:41:27.478197+00:00"
+    "collected_at": "2026-12-20T11:39:00.023663+00:00"
   },
   {
     "id": "68ead6b6af2b7144",
@@ -387,7 +387,7 @@
     "category": "models",
     "summary": "Introducing private, server-side memory to Private AI Compute for personal AI.",
     "published_at": "Wed, 23 Sep 2026 16:00:57 +0000",
-    "collected_at": "2026-12-20T03:41:27.478201+00:00"
+    "collected_at": "2026-12-20T11:39:00.023665+00:00"
   },
   {
     "id": "81481aa316e38773",
@@ -397,7 +397,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 23 Sep 2026 15:25:14 +0000",
-    "collected_at": "2026-12-20T03:41:27.478204+00:00"
+    "collected_at": "2026-12-20T11:39:00.023668+00:00"
   },
   {
     "id": "947e89eaa83a27ae",
@@ -407,7 +407,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 15 Sep 2026 17:05:57 +0000",
-    "collected_at": "2026-12-20T03:41:27.478209+00:00"
+    "collected_at": "2026-12-20T11:39:00.023672+00:00"
   },
   {
     "id": "f0e27f432f48fb86",
@@ -417,7 +417,7 @@
     "category": "models",
     "summary": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
     "published_at": "Tue, 08 Sep 2026 14:00:15 +0000",
-    "collected_at": "2026-12-20T03:41:27.478212+00:00"
+    "collected_at": "2026-12-20T11:39:00.023675+00:00"
   },
   {
     "id": "2b0379511ea05114",
@@ -427,7 +427,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 03 Sep 2026 15:02:08 +0000",
-    "collected_at": "2026-12-20T03:41:27.478215+00:00"
+    "collected_at": "2026-12-20T11:39:00.023678+00:00"
   },
   {
     "id": "d721843382f3485e",
@@ -437,7 +437,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 02 Sep 2026 16:24:24 +0000",
-    "collected_at": "2026-12-20T03:41:27.478220+00:00"
+    "collected_at": "2026-12-20T11:39:00.023682+00:00"
   },
   {
     "id": "63b19b50b4021cb5",
@@ -447,7 +447,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 02 Sep 2026 16:18:31 +0000",
-    "collected_at": "2026-12-20T03:41:27.478223+00:00"
+    "collected_at": "2026-12-20T11:39:00.023684+00:00"
   },
   {
     "id": "20b040f8e58f31e9",
@@ -457,7 +457,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 01 Sep 2026 17:08:51 +0000",
-    "collected_at": "2026-12-20T03:41:27.478226+00:00"
+    "collected_at": "2026-12-20T11:39:00.023687+00:00"
   },
   {
     "id": "74b1125af8681de1",
@@ -467,7 +467,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 27 Aug 2026 16:11:32 +0000",
-    "collected_at": "2026-12-20T03:41:27.478229+00:00"
+    "collected_at": "2026-12-20T11:39:00.023690+00:00"
   },
   {
     "id": "71c43cf780d371ee",
@@ -477,7 +477,7 @@
     "category": "models",
     "summary": "Piloting the world's first double-blind AI evaluations",
     "published_at": "Thu, 27 Aug 2026 12:59:16 +0000",
-    "collected_at": "2026-12-20T03:41:27.478232+00:00"
+    "collected_at": "2026-12-20T11:39:00.023692+00:00"
   },
   {
     "id": "ac6eb9276806c2f8",
@@ -487,7 +487,7 @@
     "category": "models",
     "summary": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
     "published_at": "Wed, 26 Aug 2026 17:01:00 +0000",
-    "collected_at": "2026-12-20T03:41:27.478235+00:00"
+    "collected_at": "2026-12-20T11:39:00.023695+00:00"
   },
   {
     "id": "835a331a5b20ce16",
@@ -497,7 +497,7 @@
     "category": "models",
     "summary": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
     "published_at": "Fri, 21 Aug 2026 11:59:48 +0000",
-    "collected_at": "2026-12-20T03:41:27.478239+00:00"
+    "collected_at": "2026-12-20T11:39:00.023698+00:00"
   },
   {
     "id": "43643a3dd841363b",
@@ -507,7 +507,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 13 Aug 2026 17:04:18 +0000",
-    "collected_at": "2026-12-20T03:41:27.478242+00:00"
+    "collected_at": "2026-12-20T11:39:00.023700+00:00"
   },
   {
     "id": "1357a9ae7911e1d5",
@@ -517,7 +517,7 @@
     "category": "models",
     "summary": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
     "published_at": "Wed, 12 Aug 2026 14:01:59 +0000",
-    "collected_at": "2026-12-20T03:41:27.478245+00:00"
+    "collected_at": "2026-12-20T11:39:00.023703+00:00"
   },
   {
     "id": "1986eab2e2ed84ba",
@@ -527,7 +527,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 06 Aug 2026 15:06:15 +0000",
-    "collected_at": "2026-12-20T03:41:27.478248+00:00"
+    "collected_at": "2026-12-20T11:39:00.023706+00:00"
   },
   {
     "id": "614d79e4a866af7d",
@@ -537,7 +537,7 @@
     "category": "models",
     "summary": "Gemini Robotics ER 2 helps robots reason, collaborate, and solve real-world tasks. It represents a step change in video understanding, tool orchestration, and multi-robot collaboration for robotic applications.",
     "published_at": "Thu, 30 Jul 2026 15:00:59 +0000",
-    "collected_at": "2026-12-20T03:41:27.478251+00:00"
+    "collected_at": "2026-12-20T11:39:00.023708+00:00"
   },
   {
     "id": "05b5e14c97505dcc",
@@ -547,7 +547,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 29 Jul 2026 16:02:10 +0000",
-    "collected_at": "2026-12-20T03:41:27.478254+00:00"
+    "collected_at": "2026-12-20T11:39:00.023711+00:00"
   },
   {
     "id": "42a1992e4b242ffc",
@@ -557,7 +557,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 28 Jul 2026 13:21:37 +0000",
-    "collected_at": "2026-12-20T03:41:27.478259+00:00"
+    "collected_at": "2026-12-20T11:39:00.023715+00:00"
   },
   {
     "id": "a821810ee2b72f16",
@@ -567,7 +567,7 @@
     "category": "models",
     "summary": "Google commits $40M in AI tokens and credits for the Genesis Mission",
     "published_at": "Wed, 22 Jul 2026 13:38:54 +0000",
-    "collected_at": "2026-12-20T03:41:27.478262+00:00"
+    "collected_at": "2026-12-20T11:39:00.023718+00:00"
   },
   {
     "id": "e38a2bc2474832f2",
@@ -577,7 +577,7 @@
     "category": "models",
     "summary": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
     "published_at": "Tue, 21 Jul 2026 15:16:30 +0000",
-    "collected_at": "2026-12-20T03:41:27.478266+00:00"
+    "collected_at": "2026-12-20T11:39:00.023720+00:00"
   },
   {
     "id": "b5de177ccc831b45",
@@ -587,7 +587,7 @@
     "category": "models",
     "summary": "Google introduces Gemini 3.5 Flash Cyber, a lightweight cybersecurity model to find and patch vulnerabilities.",
     "published_at": "Fri, 17 Jul 2026 15:00:11 +0000",
-    "collected_at": "2026-12-20T03:41:27.478269+00:00"
+    "collected_at": "2026-12-20T11:39:00.023723+00:00"
   },
   {
     "id": "53ad893ddb18c2e1",
@@ -597,7 +597,7 @@
     "category": "models",
     "summary": "Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience and AI models.",
     "published_at": "Thu, 16 Jul 2026 09:30:42 +0000",
-    "collected_at": "2026-12-20T03:41:27.478272+00:00"
+    "collected_at": "2026-12-20T11:39:00.023726+00:00"
   },
   {
     "id": "13f77bbb5cb94408",
@@ -607,7 +607,7 @@
     "category": "models",
     "summary": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
     "published_at": "Mon, 13 Jul 2026 12:37:28 +0000",
-    "collected_at": "2026-12-20T03:41:27.478277+00:00"
+    "collected_at": "2026-12-20T11:39:00.023730+00:00"
   },
   {
     "id": "f6b3f809726c47bb",
@@ -617,7 +617,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Fri, 03 Jul 2026 14:25:43 +0000",
-    "collected_at": "2026-12-20T03:41:27.478280+00:00"
+    "collected_at": "2026-12-20T11:39:00.023733+00:00"
   },
   {
     "id": "270bf5aff18a95d1",
@@ -627,7 +627,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 30 Jun 2026 16:02:40 +0000",
-    "collected_at": "2026-12-20T03:41:27.478283+00:00"
+    "collected_at": "2026-12-20T11:39:00.023735+00:00"
   },
   {
     "id": "172fd12b4fe6c6e0",
@@ -637,7 +637,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 24 Jun 2026 16:30:01 +0000",
-    "collected_at": "2026-12-20T03:41:27.478286+00:00"
+    "collected_at": "2026-12-20T11:39:00.023738+00:00"
   },
   {
     "id": "334cabed9c982aa6",
@@ -647,7 +647,7 @@
     "category": "models",
     "summary": "UK government partners with Google DeepMind to build a new AI-powered prototype aimed at faster housing decisions.",
     "published_at": "Tue, 16 Jun 2026 21:29:50 +0000",
-    "collected_at": "2026-12-20T03:41:27.478289+00:00"
+    "collected_at": "2026-12-20T11:39:00.023741+00:00"
   },
   {
     "id": "45bc33c734d049b3",
@@ -657,7 +657,7 @@
     "category": "models",
     "summary": "Securing internal systems with an AI Control Roadmap, combining traditional safeguards and real-time monitoring.",
     "published_at": "Tue, 16 Jun 2026 15:46:31 +0000",
-    "collected_at": "2026-12-20T03:41:27.478293+00:00"
+    "collected_at": "2026-12-20T11:39:00.023744+00:00"
   },
   {
     "id": "e424724a1fa2a12d",
@@ -667,7 +667,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 10 Jun 2026 16:24:11 +0000",
-    "collected_at": "2026-12-20T03:41:27.478296+00:00"
+    "collected_at": "2026-12-20T11:39:00.023747+00:00"
   },
   {
     "id": "416f1eec7676dbeb",
@@ -677,7 +677,7 @@
     "category": "models",
     "summary": "Google DeepMind and partners announce a $10M funding call for multi-agent safety research.",
     "published_at": "Wed, 10 Jun 2026 10:21:19 +0000",
-    "collected_at": "2026-12-20T03:41:27.478299+00:00"
+    "collected_at": "2026-12-20T11:39:00.023749+00:00"
   },
   {
     "id": "45b0a390bb942370",
@@ -687,7 +687,7 @@
     "category": "models",
     "summary": "Gemini 3.5 Live Translate brings near real-time, natural speech translation to Google AI Studio, Google Translate and Google Meet.",
     "published_at": "Tue, 09 Jun 2026 15:16:25 +0000",
-    "collected_at": "2026-12-20T03:41:27.478302+00:00"
+    "collected_at": "2026-12-20T11:39:00.023752+00:00"
   },
   {
     "id": "533d0694cd8a54af",
@@ -697,7 +697,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 09 Jun 2026 14:10:19 +0000",
-    "collected_at": "2026-12-20T03:41:27.478305+00:00"
+    "collected_at": "2026-12-20T11:39:00.023755+00:00"
   },
   {
     "id": "6154bab88f7c340c",
@@ -707,7 +707,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Tue, 09 Jun 2026 14:02:33 +0000",
-    "collected_at": "2026-12-20T03:41:27.478308+00:00"
+    "collected_at": "2026-12-20T11:39:00.023757+00:00"
   },
   {
     "id": "3d5aa39d0e80ce2a",
@@ -717,7 +717,7 @@
     "category": "models",
     "summary": "Results from a randomized controlled trial show the potential of Gemini’s Guided Learning feature to boost engagement and accelerate learning.",
     "published_at": "Mon, 08 Jun 2026 13:04:59 +0000",
-    "collected_at": "2026-12-20T03:41:27.478312+00:00"
+    "collected_at": "2026-12-20T11:39:00.023760+00:00"
   },
   {
     "id": "03e0e0ace490669f",
@@ -727,7 +727,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Thu, 21 May 2026 19:46:42 +0000",
-    "collected_at": "2026-12-20T03:41:27.478315+00:00"
+    "collected_at": "2026-12-20T11:39:00.023762+00:00"
   },
   {
     "id": "f5a5b06be6d958fc",
@@ -737,7 +737,7 @@
     "category": "models",
     "summary": "Biologists use Co-Scientist to find novel factors that successfully rejuvenate human cells.",
     "published_at": "Mon, 18 May 2026 18:21:39 +0000",
-    "collected_at": "2026-12-20T03:41:27.478318+00:00"
+    "collected_at": "2026-12-20T11:39:00.023765+00:00"
   },
   {
     "id": "31fa40f0efa4b716",
@@ -747,7 +747,7 @@
     "category": "models",
     "summary": "We’re expanding access to Google AI Ultra subscribers globally and introducing a new capability powered by Street View.",
     "published_at": "Sun, 17 May 2026 19:53:18 +0000",
-    "collected_at": "2026-12-20T03:41:27.478321+00:00"
+    "collected_at": "2026-12-20T11:39:00.023768+00:00"
   },
   {
     "id": "3381a474afe6dd0c",
@@ -757,7 +757,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Sun, 17 May 2026 19:50:57 +0000",
-    "collected_at": "2026-12-20T03:41:27.478324+00:00"
+    "collected_at": "2026-12-20T11:39:00.023770+00:00"
   },
   {
     "id": "ca0e62e19a600290",
@@ -767,7 +767,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Sun, 17 May 2026 19:43:45 +0000",
-    "collected_at": "2026-12-20T03:41:27.478328+00:00"
+    "collected_at": "2026-12-20T11:39:00.023773+00:00"
   },
   {
     "id": "dc7439051cc248a6",
@@ -777,7 +777,7 @@
     "category": "models",
     "summary": "A collection of science tools and experiments to expand the scale and precision of scientific exploration.",
     "published_at": "Sun, 17 May 2026 13:50:34 +0000",
-    "collected_at": "2026-12-20T03:41:27.478331+00:00"
+    "collected_at": "2026-12-20T11:39:00.023776+00:00"
   },
   {
     "id": "7c756297345c2d26",
@@ -787,7 +787,7 @@
     "category": "models",
     "summary": "We're expanding our tools to help you understand how content was created and edited across the web.",
     "published_at": "Sun, 17 May 2026 13:43:50 +0000",
-    "collected_at": "2026-12-20T03:41:27.478334+00:00"
+    "collected_at": "2026-12-20T11:39:00.023778+00:00"
   },
   {
     "id": "bc2f663b55436626",
@@ -797,7 +797,7 @@
     "category": "models",
     "summary": "Google DeepMind and Singapore partner to apply frontier AI to address complex challenges across health, education, and sustainability and more.",
     "published_at": "Sat, 16 May 2026 09:13:34 +0000",
-    "collected_at": "2026-12-20T03:41:27.478338+00:00"
+    "collected_at": "2026-12-20T11:39:00.023782+00:00"
   },
   {
     "id": "c28761bd296716ea",
@@ -807,7 +807,7 @@
     "category": "models",
     "summary": "Clare Bryant uses Co-Scientist to identify genetic triggers in emerging infectious diseases.",
     "published_at": "Sat, 16 May 2026 08:16:06 +0000",
-    "collected_at": "2026-12-20T03:41:27.478342+00:00"
+    "collected_at": "2026-12-20T11:39:00.023785+00:00"
   },
   {
     "id": "4bb07558bb37c942",
@@ -817,7 +817,7 @@
     "category": "models",
     "summary": "Calico Life Sciences uses Co-Scientist to connect scattered findings and generate new leads in aging research.",
     "published_at": "Sat, 16 May 2026 08:08:44 +0000",
-    "collected_at": "2026-12-20T03:41:27.478345+00:00"
+    "collected_at": "2026-12-20T11:39:00.023788+00:00"
   },
   {
     "id": "f5132994aca5b494",
@@ -827,7 +827,7 @@
     "category": "models",
     "summary": "Filippo Menolascina uses Co-Scientist to identify new liver disease treatments and explain why existing drugs only help certain patients.",
     "published_at": "Sat, 16 May 2026 08:00:15 +0000",
-    "collected_at": "2026-12-20T03:41:27.478348+00:00"
+    "collected_at": "2026-12-20T11:39:00.023790+00:00"
   },
   {
     "id": "6ce8ca3ce4aab7a5",
@@ -837,7 +837,7 @@
     "category": "models",
     "summary": "Co-Scientist unites Boston Children’s Hospital and MIT’s labs to explore new RNA-based treatments for ALS.",
     "published_at": "Sat, 16 May 2026 07:53:11 +0000",
-    "collected_at": "2026-12-20T03:41:27.478351+00:00"
+    "collected_at": "2026-12-20T11:39:00.023793+00:00"
   },
   {
     "id": "7807ac29869253ae",
@@ -847,7 +847,7 @@
     "category": "models",
     "summary": "Stanford geneticist uses Co-Scientist to help find new treatments for chronic liver disease and liver fibrosis.",
     "published_at": "Sat, 16 May 2026 07:40:27 +0000",
-    "collected_at": "2026-12-20T03:41:27.478355+00:00"
+    "collected_at": "2026-12-20T11:39:00.023796+00:00"
   },
   {
     "id": "1c8f3fa51238191a",
@@ -857,7 +857,7 @@
     "category": "models",
     "summary": "Learn how our WeatherNext AI model help forecasters give communities unprecedented time to prepare ahead of  the historic Hurricane Melissa.",
     "published_at": "Sat, 16 May 2026 03:14:17 +0000",
-    "collected_at": "2026-12-20T03:41:27.478358+00:00"
+    "collected_at": "2026-12-20T11:39:00.023799+00:00"
   },
   {
     "id": "f53f7bc596980a1c",
@@ -867,7 +867,7 @@
     "category": "models",
     "summary": "Gemini 3.5 is built to help you execute complex, agentic workflows.",
     "published_at": "Fri, 15 May 2026 22:50:12 +0000",
-    "collected_at": "2026-12-20T03:41:27.478362+00:00"
+    "collected_at": "2026-12-20T11:39:00.023802+00:00"
   },
   {
     "id": "ff20f1578f69c29a",
@@ -877,7 +877,7 @@
     "category": "models",
     "summary": "Introducing Co-Scientist, a collaborative AI partner built with Gemini to help researchers accelerate scientific breakthroughs.",
     "published_at": "Tue, 12 May 2026 14:40:07 +0000",
-    "collected_at": "2026-12-20T03:41:27.478365+00:00"
+    "collected_at": "2026-12-20T11:39:00.023805+00:00"
   },
   {
     "id": "99b1170ac1453321",
@@ -887,7 +887,7 @@
     "category": "models",
     "summary": "Explore how AlphaEvolve's Gemini-powered algorithms are driving impact across business, infrastructure, and science.",
     "published_at": "Wed, 06 May 2026 10:43:49 +0000",
-    "collected_at": "2026-12-20T03:41:27.478368+00:00"
+    "collected_at": "2026-12-20T11:39:00.023808+00:00"
   },
   {
     "id": "55a6a125da398cda",
@@ -897,7 +897,7 @@
     "category": "models",
     "summary": "Researching the path to AI-augmented care and development of an AI co-clinician.",
     "published_at": "Thu, 30 Apr 2026 12:14:15 +0000",
-    "collected_at": "2026-12-20T03:41:27.478372+00:00"
+    "collected_at": "2026-12-20T11:39:00.023810+00:00"
   },
   {
     "id": "6dae1ac749b9f887",
@@ -907,7 +907,7 @@
     "category": "models",
     "summary": "Google DeepMind and Korea partner to accelerate scientific breakthroughs using frontier AI models",
     "published_at": "Mon, 27 Apr 2026 07:00:06 +0000",
-    "collected_at": "2026-12-20T03:41:27.478376+00:00"
+    "collected_at": "2026-12-20T11:39:00.023813+00:00"
   },
   {
     "id": "a9b507c37a919260",
@@ -917,7 +917,7 @@
     "category": "models",
     "summary": "",
     "published_at": "Wed, 22 Apr 2026 10:20:03 +0000",
-    "collected_at": "2026-12-20T03:41:27.478380+00:00"
+    "collected_at": "2026-12-20T11:39:00.023816+00:00"
   },
   {
     "id": "58a08541d57d0a18",
@@ -927,7 +927,7 @@
     "category": "models",
     "summary": "Google DeepMind partners with global consultancies to bring the power of frontier AI to organizations around the world.",
     "published_at": "Tue, 21 Apr 2026 14:54:15 +0000",
-    "collected_at": "2026-12-20T03:41:27.478383+00:00"
+    "collected_at": "2026-12-20T11:39:00.023819+00:00"
   },
   {
     "id": "099f9582ba24fbd2",
@@ -937,7 +937,7 @@
     "category": "models",
     "summary": "Our newest audio model introduces granular audio tags that give you precise control to direct AI speech for expressive audio generation.",
     "published_at": "Wed, 15 Apr 2026 16:03:19 +0000",
-    "collected_at": "2026-12-20T03:41:27.478386+00:00"
+    "collected_at": "2026-12-20T11:39:00.023821+00:00"
   },
   {
     "id": "281297e7c5b7ddaf",
@@ -947,7 +947,7 @@
     "category": "models",
     "summary": "Gemini Robotics ER 1.6: Enhancing spatial reasoning and multi-view understanding for autonomous robotics.",
     "published_at": "Mon, 13 Apr 2026 15:52:13 +0000",
-    "collected_at": "2026-12-20T03:41:27.478389+00:00"
+    "collected_at": "2026-12-20T11:39:00.023824+00:00"
   },
   {
     "id": "73ad88bbe15b4741",
@@ -957,7 +957,7 @@
     "category": "models",
     "summary": "Gemma 4: Our most intelligent open models to date, purpose-built for advanced reasoning and agentic workflows.",
     "published_at": "Thu, 02 Apr 2026 16:00:49 +0000",
-    "collected_at": "2026-12-20T03:41:27.478392+00:00"
+    "collected_at": "2026-12-20T11:39:00.023826+00:00"
   },
   {
     "id": "4747a5a762159b7a",
@@ -967,7 +967,7 @@
     "category": "models",
     "summary": "Google DeepMind is transforming the mouse pointer into a context-aware AI partner. Move beyond the friction of traditional prompting with intuitive AI collaboration in Chrome and beyond.",
     "published_at": "Sun, 29 Mar 2026 10:50:49 +0000",
-    "collected_at": "2026-12-20T03:41:27.478395+00:00"
+    "collected_at": "2026-12-20T11:39:00.023829+00:00"
   },
   {
     "id": "cd69125d9969d45d",
@@ -977,7 +977,7 @@
     "category": "models",
     "summary": "Our latest voice model has improved precision and lower latency to make voice interactions more fluid, natural and precise.",
     "published_at": "Thu, 26 Mar 2026 15:23:35 +0000",
-    "collected_at": "2026-12-20T03:41:27.478398+00:00"
+    "collected_at": "2026-12-20T11:39:00.023832+00:00"
   },
   {
     "id": "6b7e6317e9307804",
@@ -987,7 +987,7 @@
     "category": "models",
     "summary": "Google DeepMind researches AI's harmful manipulation risks across areas like finance and health, leading to new safety measures.",
     "published_at": "Wed, 25 Mar 2026 16:46:20 +0000",
-    "collected_at": "2026-12-20T03:41:27.478401+00:00"
+    "collected_at": "2026-12-20T11:39:00.023834+00:00"
   },
   {
     "id": "6eec7c7553b919c2",
@@ -997,6 +997,6 @@
     "category": "models",
     "summary": "Introducing Lyria 3 Pro, which unlocks longer tracks with structural awareness. We’re also bringing Lyria to more Google products and surfaces.",
     "published_at": "Wed, 25 Mar 2026 16:01:39 +0000",
-    "collected_at": "2026-12-20T03:41:27.478406+00:00"
+    "collected_at": "2026-12-20T11:39:00.023838+00:00"
   }
 ]
